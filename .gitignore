@@ -1,0 +1,34 @@
+# Secrets & Signing Keys (NEVER commit to GitHub!)
+*.jks
+*.keystore
+android/key.properties
+key.properties
+*.p12
+*.mobileprovision
+*service-account*.json
+*revenuecat*.json
+.env
+.env.*
+
+# Flutter / Dart build artifacts
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.iml
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
